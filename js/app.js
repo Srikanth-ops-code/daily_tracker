@@ -24,12 +24,14 @@ const HOME = { admin: '/admin/users', tl: '/tl/team', agent: '/agent' };
 
 // External game link shown in the agent sidebar (opens in a new tab).
 const GAME_URL = 'https://firing-fish-game.netlify.app/';
+const MUSIC_URL = 'https://swarnna.netlify.app/';
 
 const NAV = {
   admin: [['/admin/users', '◫', 'User management'], ['/admin/roster', '▦', 'Week-off roster']],
   tl: [['/tl/team', '▥', 'Team overview'], ['/tl/errors', '▤', 'Upload Error Spreadsheet'], ['export', '⇩', 'Export Excel']],
   agent: [['/agent', '▥', 'My dashboard'], ['/agent/calendar', '▦', 'Daily calendar'], ['/agent/roster', '◷', 'My week-offs'], ['/agent/errors', '▤', 'Error Management'],
-    [GAME_URL, '🎮', 'Play Firing Fish ↗']],
+    [GAME_URL, '🎮', 'Play Firing Fish ↗'],
+    [MUSIC_URL, '🎵', 'Listen to Music ↗']],
 };
 
 // Change the address and render once (hashchange does not fire for the same hash).
