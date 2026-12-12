@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Swara – Telugu, Tamil, Hindi, Kannada & Pop music</title>
+  <meta name="description" content="Listen to trending Telugu, Tamil, Hindi, Kannada and pop songs in one place.">
+  <meta name="theme-color" content="#121212">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <script type="module" src="js/app.js"></script>
+</head>
+<body>
+  <div class="layout">
+    <aside class="sidebar">
+      <a class="brand" href="#/" aria-label="Swara home">
+        <img src="favicon.svg" alt="" width="34" height="34"><span>Swara</span>
+      </a>
+      <nav class="nav-main">
+        <a href="#/" data-nav><span class="nav-icon">⌂</span>Home</a>
+        <a href="#/search" data-nav><span class="nav-icon">⌕</span>Search</a>
+        <a href="#/library" data-nav><span class="nav-icon">♥</span>Your Library</a>
+      </nav>
+      <div class="nav-label">Browse</div>
+      <nav class="nav-browse" id="nav-browse"></nav>
+      <p class="sidebar-foot">Music plays through Spotify's official player. Swara does not host any songs.</p>
+    </aside>
+
+    <main class="main" id="main"><div id="view"></div></main>
+
+    <aside class="now-playing" aria-label="Now playing">
+      <div class="np-head">
+        <button class="np-toggle" id="np-toggle" aria-label="Show or hide player">
+          <span class="np-eyebrow">Now playing</span>
+          <span class="np-title" id="np-title">—</span>
+          <span class="np-type" id="np-type"></span>
+        </button>
+        <div class="np-actions">
+          <button class="like-big" id="np-like" aria-label="Like" aria-pressed="false">♥</button>
+          <a class="icon-btn" id="np-open" target="_blank" rel="noopener noreferrer" title="Open in Spotify" aria-label="Open in Spotify">↗</a>
+        </div>
+      </div>
+      <div class="embed" id="embed"><div class="embed-loading">Loading player…</div></div>
+    </aside>
+  </div>
+</body>
+</html>
