@@ -91,3 +91,9 @@
 .sidebar nav a.active{background:#142943;color:#fff}
 .sidebar nav button.nav-link{all:unset;color:#aabbd2;padding:12px 13px;border-radius:9px;font-weight:600;cursor:pointer}
 .sidebar nav button.nav-link:hover{background:#142943;color:#fff}
+
+/* Game and music pages shown inside the tracker */
+.embed-bar{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:12px;font-size:14px}
+.embed-frame{height:calc(100vh - 190px);min-height:520px;border:1px solid var(--line,#24344e);border-radius:14px;overflow:hidden;background:#000}
+.embed-frame iframe{width:100%;height:100%;border:0;display:block}
+@media(max-width:760px){.embed-frame{height:75vh;min-height:420px}}
