@@ -5,7 +5,7 @@ import { href, destroyCharts, exportTeam, reload } from './ui.js';
 import { adminUsers, adminRoster } from './admin.js';
 import { agentDashboard, agentCalendar, agentRoster, agentErrors } from './agent.js';
 import { tlTeam, tlAgent, tlErrors } from './tl.js';
-import { agentGame, agentMusic } from './embeds.js';
+import { agentGame } from './embeds.js';
 
 const root = document.getElementById('app');
 let currentUser = null;
@@ -18,7 +18,6 @@ const routes = [
   { path: '/agent/roster', roles: ['agent'], heading: 'My week-offs & leave',       page: agentRoster },
   { path: '/agent/errors', roles: ['agent'], heading: 'My Error Management',        page: agentErrors },
   { path: '/agent/game',   roles: ['agent'], heading: 'Firing Fish',                page: agentGame },
-  { path: '/agent/music',  roles: ['agent'], heading: 'Music',                      page: agentMusic },
   { path: '/tl/team',      roles: ['tl'],    heading: 'Team performance',           page: tlTeam },
   { path: /^\/tl\/agent\/([0-9a-f-]{36})$/, roles: ['tl'], heading: 'Agent performance', page: tlAgent },
   { path: '/tl/errors',    roles: ['tl'],    heading: 'Error Management Database',  page: tlErrors },
@@ -30,8 +29,7 @@ const NAV = {
   admin: [['/admin/users', '◫', 'User management'], ['/admin/roster', '▦', 'Week-off roster']],
   tl: [['/tl/team', '▥', 'Team overview'], ['/tl/errors', '▤', 'Upload Error Spreadsheet'], ['export', '⇩', 'Export Excel']],
   agent: [['/agent', '▥', 'My dashboard'], ['/agent/calendar', '▦', 'Daily calendar'], ['/agent/roster', '◷', 'My week-offs'], ['/agent/errors', '▤', 'Error Management'],
-    ['/agent/game', '🎮', 'Play Firing Fish'],
-    ['/agent/music', '🎵', 'Listen to Music']],
+    ['/agent/game', '🎮', 'Play Firing Fish']],
 };
 
 // Change the address and render once (hashchange does not fire for the same hash).
