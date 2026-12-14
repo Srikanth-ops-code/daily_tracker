@@ -2,8 +2,6 @@
 import { esc } from './utils.js';
 
 export const GAME_URL = 'https://firing-fish-game.netlify.app/';
-// Served from this same site (the music/ folder), so it opens inside the tracker.
-export const MUSIC_URL = 'music/index.html';
 
 function embedPage(url, title) {
   return async ctx => {
@@ -21,4 +19,3 @@ function embedPage(url, title) {
 }
 
 export const agentGame = embedPage(GAME_URL, 'Firing Fish');
-export const agentMusic = embedPage(MUSIC_URL, 'Swara Music');
